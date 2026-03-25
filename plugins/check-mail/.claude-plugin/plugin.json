@@ -1,0 +1,12 @@
+{
+  "name": "check-mail",
+  "version": "1.0.0",
+  "description": "Google Calendar + Gmail 기반 리캡 미발송 / 미답변 문의 / 후속 문의 체크리스트 자동 생성",
+  "author": {
+    "name": "suyoungchoi-pixel",
+    "url": "https://github.com/suyoungchoi-pixel"
+  },
+  "repository": "https://github.com/suyoungchoi-pixel/my-claude-plugins",
+  "license": "MIT",
+  "keywords": ["gmail", "google-calendar", "recap", "check-mail", "csm", "onboarding"]
+}
